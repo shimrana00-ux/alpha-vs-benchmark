@@ -1,2 +1,7 @@
-# alpha-vs-benchmark
-Alpha vs Benchmark — Eleanor Ridge financial tool by Shimran Alam
+# Alpha vs Benchmark
+
+Excess return after beta.
+
+Free quant tool from Eleanor Ridge. Education only, not financial advice.
+
+Built by Shimran Alam.
